@@ -280,4 +280,8 @@ See the [changelog](https://github.com/Youssef93/fast-clean/blob/master/CHANGELO
 
 fast-clean is released under the [ISC license](https://github.com/Youssef93/fast-clean/blob/master/LICENSE).
 
+## Changelog
+
+See the [Changelog](https://github.com/Youssef93/fast-clean/blob/master/CHANGELOG.md) for release history.
+
 If fast-clean is useful to you, consider giving the [project a star on GitHub](https://github.com/Youssef93/fast-clean).

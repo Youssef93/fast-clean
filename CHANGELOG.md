@@ -2,11 +2,20 @@
 
 Notable changes to fast-clean are documented in this file.
 
-## [Unreleased]
+## [1.5.4] - 2026-12-14
 
 ### Changed
 
 - Updated development dependencies, including Jest and esbuild.
+- Updated transitive dependency overrides to address security advisories.
+- Improved README documentation and added project badges.
+
+### Added
+
+- Added contribution guidelines.
+- Added a code of conduct.
+- Added a security policy.
+- Added a changelog.
 
 ## [1.5.3] - 2025-11-29
 
@@ -48,6 +57,6 @@ Notable changes to fast-clean are documented in this file.
 - Added tests for top-level `undefined`, `null`, primitive
   values, and arrays.
 
-[Unreleased]: https://github.com/Youssef93/fast-clean/commits/master/
+[1.5.4]: https://github.com/Youssef93/fast-clean/pull/23
 [1.5.3]: https://github.com/Youssef93/fast-clean/pull/20
 [1.5.2]: https://github.com/Youssef93/fast-clean/pull/18
