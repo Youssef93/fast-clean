@@ -251,3 +251,33 @@ By default, Fast-Cleaner removes:
 ![Performance Benchmark](https://github.com/Youssef93/js-object-cleaning-performance-compare/blob/master/performance.jpg?raw=true)
 
 👉 See how benchmarks were run [here](https://github.com/Youssef93/js-object-cleaning-performance-compare).
+
+[![npm version](https://img.shields.io/npm/v/fast-clean)](https://www.npmjs.com/package/fast-clean)
+[![npm downloads](https://img.shields.io/npm/dm/fast-clean)](https://www.npmjs.com/package/fast-clean)
+[![License: ISC](https://img.shields.io/badge/license-ISC-blue.svg)](LICENSE)
+[![Runtime dependencies: 0](https://img.shields.io/badge/runtime%20dependencies-0-brightgreen.svg)](package.json)
+[![GitHub stars](https://img.shields.io/github/stars/Youssef93/fast-clean)](https://github.com/Youssef93/fast-clean)
+
+## Maintenance Status
+
+fast-clean is a feature-stable, actively maintained open-source library. Its focused API and zero-runtime-dependency design minimize the need for frequent releases.
+
+Releases are published when meaningful bug fixes, security updates, compatibility improvements, or features are needed. Contributions and bug reports are welcome.
+
+## Contributing
+
+See the [contribution guidelines](https://github.com/Youssef93/fast-clean/blob/master/CONTRIBUTING.md) and [code of conduct](https://github.com/Youssef93/fast-clean/blob/master/CODE_OF_CONDUCT.md). If you find a bug or have a suggestion, please open an [issue](https://github.com/Youssef93/fast-clean/issues).
+
+## Security
+
+For privately reporting potential vulnerabilities and information about supported versions, see the [security policy](https://github.com/Youssef93/fast-clean/blob/master/SECURITY.md).
+
+## Changelog
+
+See the [changelog](https://github.com/Youssef93/fast-clean/blob/master/CHANGELOG.md) for notable changes.
+
+## License
+
+fast-clean is released under the [ISC license](https://github.com/Youssef93/fast-clean/blob/master/LICENSE).
+
+If fast-clean is useful to you, consider giving the [project a star on GitHub](https://github.com/Youssef93/fast-clean).
